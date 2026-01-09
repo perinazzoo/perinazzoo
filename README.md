@@ -3,7 +3,7 @@
 ```diff
 @@I'm a software developer@@
 
-+ Living in Três de Maio, Rio Grande do Sul, Brazil 🇧🇷
++ Living in Santa Rosa, Rio Grande do Sul, Brazil 🇧🇷
 - 26 years old
 ! Typescript focused developer, always learning
 # Interested in typescript, infraestructure and automation
