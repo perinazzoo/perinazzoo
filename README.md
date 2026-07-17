@@ -9,7 +9,9 @@
 # Interested in typescript, infraestructure and automation
 ```
 
-<center>Falar até papagaio fala!</blockquote>
+<div align="center">
+  <blockquote>Falar até papagaio fala!</blockquote>
+</div>
 
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=perinazzoo&langs_count=5&hide=objective-c) -->
 
