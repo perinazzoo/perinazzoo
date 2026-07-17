@@ -9,7 +9,7 @@
 # Interested in typescript, infraestructure and automation
 ```
 
-<blockquote>Below some information about the tools that I do use most:</blockquote>
+<center>Falar até papagaio fala!</blockquote>
 
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=perinazzoo&langs_count=5&hide=objective-c) -->
 
