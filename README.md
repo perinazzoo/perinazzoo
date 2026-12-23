@@ -1,6 +1,6 @@
 ### Gabriel Perinazzo
 
-Software developer at [WeDevUp](https://github.com/wedevup), based in Rio Grande do Sul, Brazil.
+Software engineer at [WeDevUp](https://github.com/wedevup), based in Rio Grande do Sul, Brazil.
 
 I build web applications end to end, from interface and API to deployment and infrastructure. My main focus is TypeScript, software architecture and automation.
 
